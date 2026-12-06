@@ -1,8 +1,19 @@
 # Microsoft 365 Administration Project
 
-Administered a Microsoft 365 tenant across organization settings, identity provisioning, Exchange mail services, SharePoint collaboration, and Defender anti-malware settings.
+## 📌 Project Overview
 
-## What I Built
+Administered a Microsoft 365 tenant across **organization settings, identity provisioning, Exchange mail services, SharePoint collaboration, and Defender anti-malware settings**.
+
+🚀 **Key Highlights:**
+
+- Connected to **Microsoft Graph from PowerShell** and provisioned users with `New-MgUser`
+- Verified **licence assignment** through Microsoft Graph licence details
+- Configured **Exchange shared mailbox delegation** and a **distribution group**, and verified mail delivery
+- Reviewed **Defender anti-malware policy** settings and **SharePoint and OneDrive external sharing** settings
+
+---
+
+## 🔧 What I Built
 
 - Customized Microsoft 365 organization profile and theme settings.
 - Added help desk contact information for end users.
@@ -17,29 +28,34 @@ Administered a Microsoft 365 tenant across organization settings, identity provi
 - Created and verified a SharePoint document library site.
 - Reviewed SharePoint and OneDrive external sharing settings.
 
-## Tools Used
+---
 
-- Microsoft 365 Admin Center
-- PowerShell
-- Microsoft Graph
-- Exchange Admin Center
-- Outlook
-- SharePoint Admin Center
-- Microsoft Defender portal
+## 🛠 Tools Used
 
-## Screenshot Evidence
+✔ **Microsoft 365 Admin Center** - Organization settings  
+✔ **PowerShell & Microsoft Graph** - User provisioning and licence verification  
+✔ **Exchange Admin Center** - Shared mailbox and distribution group  
+✔ **Outlook** - Mail delivery verification  
+✔ **SharePoint Admin Center** - Sites and sharing settings  
+✔ **Microsoft Defender portal** - Anti-malware policy review
 
-[View the screenshots PDF](docs/microsoft-365-administration-project-screenshots.pdf)
+---
 
-The PDF shows tenant customization, Microsoft Graph user provisioning, licence verification, Exchange mailbox/group configuration, mail-flow verification, Defender anti-malware settings, SharePoint site administration, and sharing-policy review.
+## 📸 Screenshot Evidence
 
-## Skills Demonstrated
+> 💾 **[Download Screenshots PDF](docs/microsoft-365-administration-project-screenshots.pdf)**
 
-- Microsoft 365 tenant administration
-- Identity provisioning with PowerShell and Microsoft Graph
-- Licence verification
-- Exchange shared mailbox and distribution group administration
-- Mail-flow verification
-- SharePoint site and sharing administration
-- Microsoft Defender policy review
-- Cloud administration documentation
+The PDF shows tenant customization, Microsoft Graph user provisioning, licence verification, Exchange mailbox and group configuration, mail-flow verification, Defender anti-malware settings, SharePoint site administration, and sharing-policy review.
+
+---
+
+## ✅ Skills Demonstrated
+
+✅ Microsoft 365 tenant administration  
+✅ Identity provisioning with PowerShell and Microsoft Graph  
+✅ Licence verification  
+✅ Exchange shared mailbox and distribution group administration  
+✅ Mail-flow verification  
+✅ SharePoint site and sharing administration  
+✅ Microsoft Defender policy review  
+✅ Cloud administration documentation
