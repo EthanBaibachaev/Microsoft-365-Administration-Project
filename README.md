@@ -43,7 +43,7 @@ Administered a Microsoft 365 tenant across **organization settings, identity pro
 
 ## 📸 Screenshot Evidence
 
-> 💾 **[Download Screenshots PDF](docs/microsoft-365-administration-project-screenshots.pdf)**
+> 💾 **[Download Screenshots PDF](Docs/microsoft-365-administration-project-screenshots.pdf)**
 
 The PDF shows tenant customization, Microsoft Graph user provisioning, licence verification, Exchange mailbox and group configuration, mail-flow verification, Defender anti-malware settings, SharePoint site administration, and sharing-policy review.
 
